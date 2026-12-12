@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payoo-mfs</title>
+    <link rel="stylesheet" href="src/all.min.css">
+    <link rel="stylesheet" href="src/output.css">
+</head>
+<body class="bg-white">
+
+<!-- LOGIN PART START     -->
+
+<section class="flex justify-center my-10">
+    <div class="max-w-myContainer mx-auto w-full">
+        <div class="bg-[#F4F5F7] rounded-3xl px-6 py-40 w-full flex flex-col justify-center items-center">
+            <img src="assets/logo.svg" class=" w-fit -mb-50 z-0">
+            <div class="bg-[white] p-9 rounded-3xl z-10 w-full">
+                <div class="flex flex-col gap-y-6">
+                    <div class="flex flex-col gap-y-3 w-full">
+                        <h6 class="font-Outfit font-medium text-[16px] text-[#080808] w-full">Mobile Number</h6>
+                        <input id="inputNumberLogin" type="number" placeholder="Enter Your Number" class="focus:outline-none focus:ring focus:ring-[#0874F2] px-5 py-4 bg-[#F4F5F7] rounded-full placeholder:font-Outfit placeholder:font-normal placeholder:text-[16px] placeholder:text-[#080808]/40 w-full">
+                    </div>
+                    <div class="flex flex-col gap-y-3 w-full">
+                        <h6 class="font-Outfit font-medium text-[16px] text-[#080808] w-full">4 Digit Pin</h6>
+                        <input id="inputPinLogin" type="password" placeholder="Enter 4 Digit Pin" class="focus:outline-none focus:ring focus:ring-[#0874F2] px-5 py-4 bg-[#F4F5F7] rounded-full placeholder:font-Outfit placeholder:font-normal placeholder:text-[16px] placeholder:text-[#080808]/40 w-full">
+                    </div>
+                    <button id="btnLogin" class="w-full px-5 py-3.5 bg-[#0874F2] rounded-full font-Outfit font-semibold text-[20px] text-[#FFFF] hover:bg-[#0763cd] cursor-pointer transition-all duration-300">Login</button>
+                    <h1 id="errorLogin" class="hidden p-2 rounded-md font-Outfit font-medium text-[14px] text-[#e93434] bg-[#ffebeb] w-full"><i class="fa-solid fa-exclamation"></i>Error Copy</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- LOGIN PART END     -->
+    
+
+<script src="js/login.js"></script>
+</body>
+</html>

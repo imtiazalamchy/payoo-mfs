@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payoo-mfs</title>
+    <link rel="stylesheet" href="src/all.min.css">
+    <link rel="stylesheet" href="src/output.css">
+</head>
+<body class="bg-[#ecedef]">
+
+<!-- DASHBOARD PART START     -->
+
+<section class="flex justify-center my-10">
+    <div class="max-w-myContainer mx-auto w-full">
+        <div class="bg-[#F4F5F7] rounded-3xl w-full pb-6">
+            
+            <!-- TOP PART START     -->
+
+            <div class="bg-white px-6 rounded-bl-3xl rounded-br-3xl pb-6">
+                <img src="assets/Status Bar Black.svg">
+                <div class="flex justify-between items-center w-full py-3 border-b border-b-[#080808]/10">
+                    <div class="flex items-center gap-x-2 ">
+                        <img src="assets/icon.png" id="mainIcon" class="cursor-pointer">
+                        <div class="flex flex-col gap-y-px">
+                            <h5  class="font-Outfit font-semibold text-[20px] text-[#080808]/90">$<span id="mainBalance">45000</span></h5>
+                            <h6 class="font-Outfit font-normal text-[16px] text-[#080808]/50">Available Balance</h6>
+                        </div>
+                    </div>
+                    <button id="btnLogOut" class="inline-flex items-center px-3 py-2.5 bg-[white] rounded-2 font-Outfit font-medium text-[14px] text-[#080808]/50 border border-[#080808]/10 rounded-lg cursor-pointer"><i class="fa-solid fa-arrow-right-to-bracket rotate-180 mr-1 text-[16px]"></i> Log Out</button>
+                </div>
+                <div class="mt-8 mb-6 w-full">
+                    <h2 class="font-Outfit font-semibold text-[24px] text-[#080808] pb-2">🔥 Welcome to Payooo!</h2>
+                    <h2 class="font-Outfit font-normal text-[16px] text-[#080808]/50">Enjoy easy and convenient financial services with us. Cashout charge is low </h2>
+                </div>
+                <div class="grid grid-cols-3 gap-3 w-full">
+                    <div id="addMoneyFeature" class="group flex flex-col gap-y-2 justify-center items-center w-full py-5 border border-[#080808]/10 rounded-xl hover:bg-[#0874F2] transition-all duration-300">
+                        <img src="assets/features/wallet 1.svg" class="w-fit">
+                        <h6 class="font-Outfit font-normal text-[16px] text-[#080808]/50 group-hover:text-white">Add Money</h6>
+                    </div>
+                    <div id="cashOutFeature" class="group flex flex-col gap-y-2 justify-center items-center w-full py-5 border border-[#080808]/10 rounded-xl hover:bg-[#0874F2] transition-all duration-300">
+                        <img src="assets/features/send 1.svg" class="w-fit">
+                        <h6 class="font-Outfit font-normal text-[16px] text-[#080808]/50 group-hover:text-white">Cashout</h6>
+                    </div>
+                    <div class="group flex flex-col gap-y-2 justify-center items-center w-full py-5 border border-[#080808]/10 rounded-xl hover:bg-[#0874F2] transition-all duration-300">
+                        <img src="assets/features/money 1.svg" class="w-fit">
+                        <h6 class="font-Outfit font-normal text-[16px] text-[#080808]/50 group-hover:text-white">Transfer Money</h6>
+                    </div>
+                    <div class="group flex flex-col gap-y-2 justify-center items-center w-full py-5 border border-[#080808]/10 rounded-xl hover:bg-[#0874F2] transition-all duration-300">
+                        <img src="assets/features/financial 1.svg" class="w-fit">
+                        <h6 class="font-Outfit font-normal text-[16px] text-[#080808]/50 group-hover:text-white">Get Bonus</h6>
+                    </div>
+                    <div class="group flex flex-col gap-y-2 justify-center items-center w-full py-5 border border-[#080808]/10 rounded-xl hover:bg-[#0874F2] transition-all duration-300">
+                        <img src="assets/features/purse 1.svg" class="w-fit">
+                        <h6 class="font-Outfit font-normal text-[16px] text-[#080808]/50 group-hover:text-white">Pay Bill</h6>
+                    </div>
+                    <div class="group flex flex-col gap-y-2 justify-center items-center w-full py-5 border border-[#080808]/10 rounded-xl hover:bg-[#0874F2] transition-all duration-300">
+                        <img src="assets/features/transaction 1.svg" class="w-fit">
+                        <h6 class="font-Outfit font-normal text-[16px] text-[#080808]/50 group-hover:text-white">Transactions</h6>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOP PART END     -->
+             
+            <!-- LATEST PAYMENT PART START     -->
+
+            <div id="latestPaymentPart" class="mt-8 px-6">
+                <div class="flex items-center justify-between mb-4">
+                    <h4 class="font-Outfit font-semibold text-[18px] text-[#080808]/90">Latest Payment</h4>
+                    <a href="" class="font-Outfit font-medium text-[14px] text-[#0874F2] underline">View All</a>
+                </div>
+                <div class="flex flex-col gap-y-4">
+                    <div class="flex items-center justify-between bg-[white] border border-[#080808]/10 px-4 py-3.5 rounded-xl">
+                        <div class="flex items-center gap-x-2">
+                            <img src="assets/latest payment/wallet 1.svg">
+                            <div class="">
+                                <h5 class="font-Outfit font-semibold text-[16px] text-[#080808]/90">Electricity Bill</h5>
+                                <h6 class="font-Outfit font-normal text-[13px] text-[#080808]/50">Today 01:44 AM</h6>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-ellipsis-vertical text-[20px] text-[#080808]/50"></i>
+                    </div>
+                    <div class="flex items-center justify-between bg-[white] border border-[#080808]/10 px-4 py-3.5 rounded-xl">
+                        <div class="flex items-center gap-x-2">
+                            <img src="assets/latest payment/wallet 1.svg">
+                            <div class="">
+                                <h5 class="font-Outfit font-semibold text-[16px] text-[#080808]/90">Bank Deposit</h5>
+                                <h6 class="font-Outfit font-normal text-[13px] text-[#080808]/50">Today 01:44 AM</h6>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-ellipsis-vertical text-[20px] text-[#080808]/50"></i>
+                    </div>
+                    <div class="flex items-center justify-between bg-[white] border border-[#080808]/10 px-4 py-3.5 rounded-xl">
+                        <div class="flex items-center gap-x-2">
+                            <img src="assets/latest payment/wallet 1.svg">
+                            <div class="">
+                                <h5 class="font-Outfit font-semibold text-[16px] text-[#080808]/90">Mobile Recharge</h5>
+                                <h6 class="font-Outfit font-normal text-[13px] text-[#080808]/50">Today 01:44 AM</h6>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-ellipsis-vertical text-[20px] text-[#080808]/50"></i>
+                    </div>
+                    <div class="flex items-center justify-between bg-[white] border border-[#080808]/10 px-4 py-3.5 rounded-xl">
+                        <div class="flex items-center gap-x-2">
+                            <img src="assets/latest payment/wallet 1.svg">
+                            <div class="">
+                                <h5 class="font-Outfit font-semibold text-[16px] text-[#080808]/90">Gas Bill</h5>
+                                <h6 class="font-Outfit font-normal text-[13px] text-[#080808]/50">Today 01:44 AM</h6>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-ellipsis-vertical text-[20px] text-[#080808]/50"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LATEST PAYMENT PART END     -->
+
+            <!-- ADD MONEY PART START     -->
+
+            <div id="addMoneyPart" class="mt-8 px-6 hidden">
+                <h4 class="font-Outfit font-semibold text-[18px] text-[#080808]/90 pb-4">Add Money</h4>
+                <div class="bg-[white] p-6 rounded-3xl w-full">
+                    <div class="flex flex-col gap-y-6">
+                        <div class="flex flex-col gap-y-3 w-full">
+                            <h6 class="font-Outfit font-medium text-[16px] text-[#080808]/70 w-full">Select A Bank</h6>
+                            <label class="relative">
+                                <i class="fa-solid fa-angle-down absolute right-[5%] top-[50%] translate-y-[-50%] text-[#080808]/40"></i>
+                                <select id="inputSelectBank" class="focus:outline-none focus:ring focus:ring-[#0874F2] px-5 py-4 bg-[#F4F5F7] rounded-full w-full font-Outfit font-normal text-[16px] text-[#080808]/40 appearance-none">
+                                    <option selected disabled hidden >Select Bank</option>
+                                    <option >City Bank PLC</option>
+                                    <option >Eastern Bank PLC</option>
+                                    <option >Dutch Bangla Bank PLC</option>
+                                    <option >Brac Bank PLC</option>
+                                </select>
+                            </label>
+                        </div>
+                        <div class="flex flex-col gap-y-3 w-full">
+                            <h6 class="font-Outfit font-medium text-[16px] text-[#080808]/70 w-full">Bank Account Number</h6>
+                            <input id="inputAccountNumber" type="number" placeholder="Enter 11 digit account number" class="focus:outline-none focus:ring focus:ring-[#0874F2] px-5 py-4 bg-[#F4F5F7] rounded-full placeholder:font-Outfit placeholder:font-normal placeholder:text-[16px] placeholder:text-[#080808]/40 w-full">
+                        </div>
+                        <div class="flex flex-col gap-y-3 w-full">
+                            <h6 class="font-Outfit font-medium text-[16px] text-[#080808]/70 w-full">Amount to Add</h6>
+                            <input id="inputAddAmount" type="number" placeholder="Add Amount to withdraw" class="focus:outline-none focus:ring focus:ring-[#0874F2] px-5 py-4 bg-[#F4F5F7] rounded-full placeholder:font-Outfit placeholder:font-normal placeholder:text-[16px] placeholder:text-[#080808]/40 w-full">
+                        </div>
+                        <div class="flex flex-col gap-y-3 w-full">
+                            <h6 class="font-Outfit font-medium text-[16px] text-[#080808]/70 w-full">PIN Number</h6>
+                            <input id="inputPinAddMoney" type="password" placeholder="Enter 4 digit pin number" class="focus:outline-none focus:ring focus:ring-[#0874F2] px-5 py-4 bg-[#F4F5F7] rounded-full placeholder:font-Outfit placeholder:font-normal placeholder:text-[16px] placeholder:text-[#080808]/40 w-full">
+                        </div>
+
+                        <button id="btnAddMoney" class="w-full px-5 py-3.5 bg-[#0874F2] rounded-full font-Outfit font-semibold text-[20px] text-[#FFFF] hover:bg-[#0763cd] cursor-pointer transition-all duration-300">Add Money</button>
+
+                        <h1 id="errorLogin" class="hidden p-2 rounded-md font-Outfit font-medium text-[14px] text-[#e93434] bg-[#ffebeb] w-full"><i class="fa-solid fa-exclamation"></i>Error Copy</h1>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ADD MONEY PART END     -->
+
+            <!-- CASH OUT PART START     --> 
+
+            <div id="cashOutPart" class="mt-8 px-6 hidden">
+                <h4 class="font-Outfit font-semibold text-[18px] text-[#080808]/90 pb-4">Cash Out</h4>
+                <div class="bg-[white] p-6 rounded-3xl w-full">
+                    <div class="flex flex-col gap-y-6">
+                        <div class="flex flex-col gap-y-3 w-full">
+                            <h6 class="font-Outfit font-medium text-[16px] text-[#080808]/70 w-full">Agent Number</h6>
+                            <input id="inputAgentNumber" type="number" placeholder="Enter 11 digit number" class="focus:outline-none focus:ring focus:ring-[#0874F2] px-5 py-4 bg-[#F4F5F7] rounded-full placeholder:font-Outfit placeholder:font-normal placeholder:text-[16px] placeholder:text-[#080808]/40 w-full">
+                        </div>
+                        <div class="flex flex-col gap-y-3 w-full">
+                            <h6 class="font-Outfit font-medium text-[16px] text-[#080808]/70 w-full">Amount</h6>
+                            <input id="inputWithdrawAmount" type="number" placeholder="Enter amount to withdraw" class="focus:outline-none focus:ring focus:ring-[#0874F2] px-5 py-4 bg-[#F4F5F7] rounded-full placeholder:font-Outfit placeholder:font-normal placeholder:text-[16px] placeholder:text-[#080808]/40 w-full">
+                        </div>
+                        <div class="flex flex-col gap-y-3 w-full">
+                            <h6 class="font-Outfit font-medium text-[16px] text-[#080808]/70 w-full">PIN Number</h6>
+                            <input id="inputPinCashOut" type="password" placeholder="Enter 4 digit pin number" class="focus:outline-none focus:ring focus:ring-[#0874F2] px-5 py-4 bg-[#F4F5F7] rounded-full placeholder:font-Outfit placeholder:font-normal placeholder:text-[16px] placeholder:text-[#080808]/40 w-full">
+                        </div>
+
+                        <button id="btnWithdrawMoney" class="w-full px-5 py-3.5 bg-[#0874F2] rounded-full font-Outfit font-semibold text-[20px] text-[#FFFF] hover:bg-[#0763cd] cursor-pointer transition-all duration-300">Withdraw Money</button>
+
+                        <h1 id="errorCashOut" class="hidden p-2 rounded-md font-Outfit font-medium text-[14px] text-[#e93434] bg-[#ffebeb] w-full"><i class="fa-solid fa-exclamation"></i>Error Copy</h1>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CASH OUT PART END     --> 
+            
+        </div>
+    </div>
+</section>
+
+<!-- DASHBOARD PART END     -->
+    
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
